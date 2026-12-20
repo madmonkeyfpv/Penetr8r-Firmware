@@ -10,9 +10,9 @@ Don't edit it by hand.
 
 | Board | Latest | OTA file (Wi-Fi) | Full file (USB, flash at 0x0) |
 |---|---|---|---|
-| cyd-inv | v1.3.0 | [cyd-inv/penetr8-v1.3.0-cyd-inv-ota.bin](cyd-inv/penetr8-v1.3.0-cyd-inv-ota.bin) | [cyd-inv/penetr8-v1.3.0-cyd-inv-full.bin](cyd-inv/penetr8-v1.3.0-cyd-inv-full.bin) |
-| cyd | v1.3.0 | [cyd/penetr8-v1.3.0-cyd-ota.bin](cyd/penetr8-v1.3.0-cyd-ota.bin) | [cyd/penetr8-v1.3.0-cyd-full.bin](cyd/penetr8-v1.3.0-cyd-full.bin) |
-| cyd2usb | v1.3.0 | [cyd2usb/penetr8-v1.3.0-cyd2usb-ota.bin](cyd2usb/penetr8-v1.3.0-cyd2usb-ota.bin) | [cyd2usb/penetr8-v1.3.0-cyd2usb-full.bin](cyd2usb/penetr8-v1.3.0-cyd2usb-full.bin) |
+| cyd-inv | v1.3.1 | [cyd-inv/penetr8-v1.3.1-cyd-inv-ota.bin](cyd-inv/penetr8-v1.3.1-cyd-inv-ota.bin) | [cyd-inv/penetr8-v1.3.1-cyd-inv-full.bin](cyd-inv/penetr8-v1.3.1-cyd-inv-full.bin) |
+| cyd | v1.3.1 | [cyd/penetr8-v1.3.1-cyd-ota.bin](cyd/penetr8-v1.3.1-cyd-ota.bin) | [cyd/penetr8-v1.3.1-cyd-full.bin](cyd/penetr8-v1.3.1-cyd-full.bin) |
+| cyd2usb | v1.3.1 | [cyd2usb/penetr8-v1.3.1-cyd2usb-ota.bin](cyd2usb/penetr8-v1.3.1-cyd2usb-ota.bin) | [cyd2usb/penetr8-v1.3.1-cyd2usb-full.bin](cyd2usb/penetr8-v1.3.1-cyd2usb-full.bin) |
 
 `cyd` is the ESP32-2432S028R ("Cheap Yellow Display"). `cyd-inv` is for
 CYDs whose screen shows inverted colours with `cyd` (for example

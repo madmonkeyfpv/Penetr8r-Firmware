@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "board": "cyd",
-  "size": 1402640,
-  "sha256": "28c6018db9a26478f91d7567e42b2dfc4b84560f1ab2f684c69e49ce354a2894",
-  "url": "https://raw.githubusercontent.com/madmonkeyfpv/Penetr8r-Firmware/main/cyd/penetr8-v1.3.0-cyd-ota.bin"
+  "size": 1402208,
+  "sha256": "84fd0c2a097810486c62d37c2af92c7d56c22e9de8bef9a7bf39a50a94133edd",
+  "url": "https://raw.githubusercontent.com/madmonkeyfpv/Penetr8r-Firmware/main/cyd/penetr8-v1.3.1-cyd-ota.bin"
 }
