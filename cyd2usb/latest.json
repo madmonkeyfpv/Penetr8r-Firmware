@@ -1,0 +1,7 @@
+{
+  "version": "1.3.0",
+  "board": "cyd2usb",
+  "size": 1402624,
+  "sha256": "5874acc2ae46aef841c6d9a481f7cc1fd002d522c1978368f87bd186b23bbd0a",
+  "url": "https://raw.githubusercontent.com/madmonkeyfpv/Penetr8r-Firmware/main/cyd2usb/penetr8-v1.3.0-cyd2usb-ota.bin"
+}
